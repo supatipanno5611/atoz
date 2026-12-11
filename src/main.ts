@@ -285,7 +285,7 @@ export default class ATOZPlugin extends Plugin {
         this.addCommand({ id: 'update-today-date', name: t('command.updateTodayDate'), icon: 'lucide-calendar-sync', callback: () => void this.properties.updateTodayDate() });
         this.addCommand({ id: 'lint-properties', name: t('command.lintProperties'), icon: 'lucide-list-x', callback: () => void this.properties.lintProperties() });
 
-        this.addCommand({ id: 'open-work-file', name: t('command.openWorkFile'), callback: () => void this.work.openWorkFile() });
+        this.addCommand({ id: 'open-work-file', name: t('command.openWorkFile'), icon: 'lucide-file-pen', callback: () => void this.work.openWorkFile() });
         this.addCommand({ id: 'close-all-tabs', name: t('command.closeAllTabs'), callback: () => void this.work.cleanupTabs() });
 
         this.addCommand({ id: 'cycle-left-sidebar-next', name: t('command.nextLeftSidebarTab'), callback: () => this.sidebarTabCycle.cycleTab('left', 1) });
