@@ -4,7 +4,6 @@ import { EditorView } from '@codemirror/view';
 import { CursorCenterFeature } from './features/CursorCenter';
 import { CutCopyFeature } from './features/CutCopy';
 import { ExecutesFeature } from './features/Executes';
-import { MobileFeature } from './features/Mobile';
 import { MoveCurrentFileFeature } from './features/MoveCurrentFile';
 import { PropertiesFeature, type TopicSource } from './features/Properties';
 import { SidebarTabCycleFeature } from './features/SidebarTabCycle';
@@ -40,7 +39,6 @@ export default class ATOZPlugin extends Plugin {
     cutCopy!: CutCopyFeature;
     symbols!: SymbolsFeature;
     work!: WorkFeature;
-    mobile!: MobileFeature;
     moveCurrentFile!: MoveCurrentFileFeature;
     sidebarTabCycle!: SidebarTabCycleFeature;
     info!: InfoFeature;
@@ -63,7 +61,6 @@ export default class ATOZPlugin extends Plugin {
         this.cutCopy = new CutCopyFeature();
         this.symbols = new SymbolsFeature(this);
         this.work = new WorkFeature(this);
-        this.mobile = new MobileFeature(this);
         this.moveCurrentFile = new MoveCurrentFileFeature(this);
         this.sidebarTabCycle = new SidebarTabCycleFeature(this);
         this.info = new InfoFeature(this);
@@ -90,7 +87,6 @@ export default class ATOZPlugin extends Plugin {
             this.app.workspace.detachLeavesOfType('atoz-budget-view');
             this.app.workspace.detachLeavesOfType('atoz-dashboard');
             this.app.workspace.detachLeavesOfType('atoz-daynight-dashboard');
-            this.mobile.install();
             this.app.workspace.onLayoutReady(() => {
            		let _koIme_lastCheckedCount = -1;
            		let _koIme_stableTickCounter = 0;
@@ -152,7 +148,6 @@ export default class ATOZPlugin extends Plugin {
             void this.saveSettings();
         }
         this._koIme_isFeatureActivated = false;
-        this.mobile.uninstall();
         this.info.uninstall();
         this.versionManager.uninstall();
         this.daynight.uninstall();
@@ -257,7 +252,6 @@ export default class ATOZPlugin extends Plugin {
 
     registerRibbonIcon() {
         this.addRibbonIcon('lucide-file-pen', t('ribbon.openWorkFile'), () => void this.work.openWorkFile());
-        this.addRibbonIcon('lucide-panel-bottom', t('ribbon.toggleMobileToolbar'), () => this.mobile.toggleMobileToolbarHidden());
         this.addRibbonIcon('lucide-bookmark-plus', t('ribbon.bookmarkActiveTab'), () => this.bookmarkActiveTab());
     }
 
@@ -284,8 +278,6 @@ export default class ATOZPlugin extends Plugin {
         this.addCommand({ id: 'execute-delete-paragraph', name: t('command.deleteParagraph'), icon: 'lucide-trash-2', callback: () => this.executes.executeDeleteParagraph() });
         this.addCommand({ id: 'focus-root-leaf', name: t('command.focusMainEditor'), callback: () => void this.executes.focusRootLeaf() });
 
-        this.addCommand({ id: 'toggle-mobile-toolbar', name: t('command.toggleMobileToolbar'), icon: 'lucide-panel-bottom', callback: () => this.mobile.toggleMobileToolbarHidden() });
-        this.addCommand({ id: 'toggle-mobile-sticky-ribbon', name: t('command.toggleStickyRibbon'), icon: 'sidebar-toggle-button-icon', callback: () => void this.mobile.toggleStickyRibbon() });
         this.addCommand({ id: 'move-current-file', name: t('command.moveCurrentFile'), icon: 'lucide-folder-input', callback: () => this.moveCurrentFile.moveCurrentFile() });
 
         this.addCommand({ id: 'edit-topics', name: t('command.editTopics'), icon: 'lucide-tags', callback: () => void this.properties.editTopics() });
@@ -350,10 +342,6 @@ export default class ATOZPlugin extends Plugin {
         this.registerDomEvent(document, 'keydown', (evt: KeyboardEvent) => {
             this.symbols.handleSmartBackspace(evt);
         }, true);
-
-        this.registerEvent(
-            this.app.workspace.on('layout-change', () => this.mobile.checkSidebarState())
-        );
 
     }
 

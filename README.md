@@ -75,7 +75,6 @@ After enabling the plugin, open **Settings → a to z** and configure only the f
 | Setting | Default | Description |
 | --- | --- | --- |
 | Enable cursor centering | Off | Keeps the cursor near the center of the screen while editing. |
-| Enable standalone sidebar ribbon | Off | Pins the ribbon to the left edge when the left sidebar is closed. Mobile and tablet only. |
 | Reading time basis | Without spaces | Character-count basis used to estimate reading time. |
 | Reading speed | `500` | Personal reading speed in characters per minute. |
 | Target presets | `1,000±50`, `1,500±75`, `2,000±100`, `3,000±150` | Writing targets. Each preset is a target ± tolerance, a range (minimum to maximum), a minimum, or a maximum. |
@@ -146,8 +145,6 @@ Type `~` followed by a symbol ID to open symbol suggestions. A symbol with a clo
 | **Cut selection or current line** | Cuts the selection, or the current line when nothing is selected. |
 | **Delete current line** | Deletes the line containing the cursor. |
 | **Focus main editor** | Returns focus to the main Markdown editor. |
-| **Toggle mobile toolbar** | Shows or hides the bottom toolbar on mobile. |
-| **Toggle standalone sidebar ribbon** | Turns the standalone sidebar ribbon on or off. |
 | **Move current file** | Moves the current Markdown file to another folder in the vault. |
 | **Edit topics** | Searches vault notes, headings, and existing block IDs to add, remove, or re-alias topic wikilinks. |
 | **Date: Insert today's date if empty** | Adds today's date only when the `date` property is absent. |
@@ -165,7 +162,7 @@ Type `~` followed by a symbol ID to open symbol suggestions. A symbol with a clo
 | **Left/Right sidebar: next/previous tab** | Cycles through the tabs of the left or right sidebar. |
 | **Restart input method fix** | Restarts the Korean input method fix. |
 
-Ribbon icons provide quick access to the work note, mobile toolbar, bookmarking the active tab, note info, and the Daynight sidebar.
+Ribbon icons provide quick access to the work note, bookmarking the active tab, note info, and the Daynight sidebar.
 
 ## Documentation
 
@@ -183,13 +180,12 @@ Detailed feature documentation is available in Korean at [atoz-docs](https://ato
 | [date-property](https://atoz-docs.vercel.app/feature-9-date-property) | Date properties |
 | [lint-properties](https://atoz-docs.vercel.app/feature-10-lint-properties) | Property cleanup |
 | [document-info](https://atoz-docs.vercel.app/feature-11-document-info) | Character counts, reading time, and writing targets |
-| [mobile-toolbar](https://atoz-docs.vercel.app/feature-12-mobile-toolbar) | Mobile toolbar visibility |
 | [snippets](https://atoz-docs.vercel.app/feature-13-snippets) | Snippet suggestions |
 | [symbols](https://atoz-docs.vercel.app/feature-14-symbols) | Symbol suggestions and paired deletion |
 | [daynight](https://atoz-docs.vercel.app/feature-15-daynight) | Daynight sleep log sidebar |
 | [versions](https://atoz-docs.vercel.app/feature-16-versions) | Saving, reverting, and comparing versions |
 | [note-list](https://atoz-docs.vercel.app/feature-17-note-list) | Auto-generated note lists |
-| [others](https://atoz-docs.vercel.app/feature-19-others) | Sidebar tab cycling, standalone ribbon, file menu items, bookmarks, and the Korean input method fix |
+| [others](https://atoz-docs.vercel.app/feature-19-others) | Sidebar tab cycling, file menu items, bookmarks, and the Korean input method fix |
 
 ## Credits
 

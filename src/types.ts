@@ -1,6 +1,5 @@
 export interface ATOZSettings {
     isCursorCenterEnabled: boolean;
-    isMobileStickyRibbonEnabled: boolean;
     snippetTrigger: string;
     snippetLimit: number;
     snippets: string[];
@@ -111,7 +110,6 @@ export function parseWritingTargetInput(query: string): { presets: WritingTarget
 
 export const DEFAULT_SETTINGS: ATOZSettings = {
     isCursorCenterEnabled: false,
-    isMobileStickyRibbonEnabled: false,
     snippetTrigger: '@',
     snippetLimit: 5,
     snippets: [],

@@ -64,17 +64,6 @@ export class ATOZSettingTab extends PluginSettingTab {
                 ],
             },
             {
-            	type: 'group' as const,
-                heading: t('settings.mobile.heading'),
-            	items: [
-            		{
-                        name: t('settings.mobile.stickyRibbon.name'),
-                        desc: t('settings.mobile.stickyRibbon.desc'),
-            			control: { type: 'toggle' as const, key: 'isMobileStickyRibbonEnabled' },
-            		},
-            	],
-            },
-            {
                 type: 'group' as const,
                 heading: t('settings.snippets.heading'),
                 items: [

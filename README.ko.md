@@ -67,7 +67,6 @@ styles.css
 | 설정 | 기본값 | 설명 |
 | --- | --- | --- |
 | 커서 중앙 고정 사용 | 꺼짐 | 편집 중 커서를 화면 중앙 근처에 유지합니다. |
-| 사이드바 독립 리본 사용 | 꺼짐 | 왼쪽 사이드바가 닫혔을 때 리본 메뉴를 화면 좌측에 고정합니다. 모바일/태블릿 전용입니다. |
 | 읽는 시간 계산 기준 | 공백 제외 | 노트 정보에서 읽는 시간을 계산할 글자 수 기준입니다. |
 | 분당 읽는 글자 수 | `500` | 읽는 시간 계산에 사용할 개인 읽기 속도입니다. |
 | 목표 글자 수 후보 | `1,000±50`, `1,500±75`, `2,000±100`, `3,000±150` | 노트별로 선택할 목표입니다. 목표±오차, 범위(최소~최대), 이상, 이하 중 하나로 지정합니다. |
@@ -140,8 +139,6 @@ notelist:
 | `선택 영역 또는 현재 행 잘라내기` | 선택 영역을 잘라내고, 선택이 없으면 현재 행을 잘라냅니다. |
 | `현재 행 삭제` | 현재 커서가 있는 행을 삭제합니다. |
 | `메인 에디터에 포커스` | 메인 마크다운 에디터로 포커스를 되돌립니다. |
-| `모바일 툴바 숨기기/보이기` | 모바일 하단 툴바를 숨기거나 표시합니다. |
-| `사이드바 독립 리본 켜기/끄기` | 사이드바 독립 리본을 켜거나 끕니다. |
 | `현재 파일 이동` | 현재 마크다운 파일을 보관소 안의 다른 폴더로 이동합니다. |
 | `주제어 편집` | 보관소 노트와 제목, 기존 블록 ID를 검색해 주제어 위키링크를 추가·제거하거나 별칭을 변경합니다. |
 | `날짜: 비어 있으면 오늘 날짜 넣기` | `date`가 없을 때만 오늘 날짜를 넣습니다. |
@@ -159,7 +156,7 @@ notelist:
 | `왼쪽/오른쪽 사이드바: 다음/이전 탭` | 왼쪽 또는 오른쪽 사이드바의 탭을 차례로 넘깁니다. |
 | `한글 입력 버그 픽스 기능 재시작` | 한글 입력 버그 픽스 기능을 다시 시작합니다. |
 
-리본 아이콘으로는 작업 노트, 모바일 툴바 숨기기/보이기, 활성 탭 북마크, 노트 정보, Daynight 사이드바를 바로 열 수 있습니다.
+리본 아이콘으로는 작업 노트, 활성 탭 북마크, 노트 정보, Daynight 사이드바를 바로 열 수 있습니다.
 
 ## 기능 문서
 
@@ -177,13 +174,12 @@ notelist:
 | [date-property](https://atoz-docs.vercel.app/feature-9-date-property) | 날짜 속성 |
 | [lint-properties](https://atoz-docs.vercel.app/feature-10-lint-properties) | 속성 정리 |
 | [document-info](https://atoz-docs.vercel.app/feature-11-document-info) | 글자 수, 읽는 시간과 목표 글자 수 |
-| [mobile-toolbar](https://atoz-docs.vercel.app/feature-12-mobile-toolbar) | 모바일 툴바 숨기기/보이기 |
 | [snippets](https://atoz-docs.vercel.app/feature-13-snippets) | 조각글 제안 |
 | [symbols](https://atoz-docs.vercel.app/feature-14-symbols) | 기호 제안과 스마트 삭제 |
 | [daynight](https://atoz-docs.vercel.app/feature-15-daynight) | Daynight 수면 기록 사이드바 |
 | [versions](https://atoz-docs.vercel.app/feature-16-versions) | 버전 저장, 되돌리기, 비교 |
 | [note-list](https://atoz-docs.vercel.app/feature-17-note-list) | 노트 목록 자동 생성 |
-| [others](https://atoz-docs.vercel.app/feature-19-others) | 사이드바 탭 순환, 독립 리본, 파일 메뉴 항목, 북마크, 한글 입력 버그 픽스 |
+| [others](https://atoz-docs.vercel.app/feature-19-others) | 사이드바 탭 순환, 파일 메뉴 항목, 북마크, 한글 입력 버그 픽스 |
 
 ## 사용한 오픈소스
 

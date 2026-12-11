@@ -6,8 +6,6 @@ export const en = {
     'command.copy': 'Copy selection or current line',
     'command.deleteParagraph': 'Delete current line',
     'command.focusMainEditor': 'Focus main editor',
-    'command.toggleMobileToolbar': 'Toggle mobile toolbar',
-    'command.toggleStickyRibbon': 'Toggle standalone sidebar ribbon',
     'command.moveCurrentFile': 'Move current file',
     'command.editTopics': 'Edit topics',
     'command.insertTodayDate': "Date: Insert today's date if empty",
@@ -24,7 +22,6 @@ export const en = {
     'command.setWritingTarget': 'Note info: Set writing target',
 
     'ribbon.openWorkFile': 'Open work note',
-    'ribbon.toggleMobileToolbar': 'Toggle mobile toolbar',
     'ribbon.bookmarkActiveTab': 'Bookmark active tab',
     'ribbon.viewDocumentInfo': 'Note info: Open sidebar',
 
@@ -45,9 +42,6 @@ export const en = {
     'settings.cursorCenter.heading': 'Cursor centering',
     'settings.cursorCenter.name': 'Enable Cursor centering',
     'settings.cursorCenter.desc': 'Keeps the Cursor near the center of the screen while editing.',
-    'settings.mobile.heading': 'Mobile',
-    'settings.mobile.stickyRibbon.name': 'Enable standalone sidebar ribbon',
-    'settings.mobile.stickyRibbon.desc': 'Pins the ribbon to the left side of the screen when the left sidebar is closed. Mobile and tablet only.',
     'settings.snippets.heading': 'Snippets',
     'settings.snippets.trigger.name': 'Snippet trigger character',
     'settings.snippets.trigger.desc': 'Typing this character opens snippet suggestions.',
@@ -140,10 +134,6 @@ export const en = {
     'info.saveInstruction': 'Append to save as a preset',
     'info.clearTarget': 'Clear target',
 
-    'mobile.toolbarHidden': 'The mobile toolbar has been hidden.',
-    'mobile.toolbarShown': 'The mobile toolbar is now visible.',
-    'mobile.stickyRibbonEnabled': 'The standalone sidebar ribbon has been enabled.',
-    'mobile.stickyRibbonDisabled': 'The standalone sidebar ribbon has been disabled.',
 
     'properties.addPrefix': "+ add '",
     'properties.addSuffix': "'",
