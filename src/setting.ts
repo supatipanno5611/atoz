@@ -11,7 +11,7 @@ import {
 import { t } from './locales';
 
 // manifest.json의 fundingUrl과 같은 주소다. PluginManifest 타입에는 fundingUrl이 없다.
-const FUNDING_URL = 'https://buymeacoffee.com/supatipanno5611';
+const FUNDING_URL = 'https://ko-fi.com/dosakkhayo';
 
 export class ATOZSettingTab extends PluginSettingTab {
     plugin: ATOZPlugin;

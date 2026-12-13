@@ -4,7 +4,7 @@ English | [한국어](README.ko.md)
 
 **한국어 사용 설명서: [atoz-docs.vercel.app](https://atoz-docs.vercel.app)**
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/supatipanno5611)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/dosakkhayo)
 
 `a to z` is an Obsidian plugin designed to streamline writing workflows, with particular support for Korean users.
 
@@ -193,7 +193,7 @@ The snippet and symbol suggestions include code adapted from [slash-snippets-plu
 
 ## Support
 
-If this plugin helps your writing, you can support its development on [Buy Me a Coffee](https://buymeacoffee.com/supatipanno5611).
+If this plugin helps your writing, you can support its development on [Ko-fi](https://ko-fi.com/dosakkhayo).
 
 ## Development
 

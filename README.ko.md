@@ -2,7 +2,7 @@
 
 [English](README.md) | 한국어
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/supatipanno5611)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/dosakkhayo)
 
 `a to z`는 한국어 사용자의 Obsidian 작성 흐름을 빠르게 만들기 위한 개인용 플러그인입니다.
 
@@ -187,7 +187,7 @@ notelist:
 
 ## 후원하기
 
-이 플러그인이 글쓰기에 도움이 되었다면 [Buy Me a Coffee](https://buymeacoffee.com/supatipanno5611)에서 개발을 응원해 주세요.
+이 플러그인이 글쓰기에 도움이 되었다면 [Ko-fi](https://ko-fi.com/dosakkhayo)에서 개발을 응원해 주세요.
 
 ## 개발하기
 
