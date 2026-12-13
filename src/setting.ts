@@ -120,7 +120,7 @@ export class ATOZSettingTab extends PluginSettingTab {
                         desc: t('settings.symbols.trigger.desc'),
                         render: (setting: Setting) => {
                             setting.addText((text) => {
-                                text.setPlaceholder('~').setValue(this.plugin.settings.symbolTrigger);
+                                text.setPlaceholder('/').setValue(this.plugin.settings.symbolTrigger);
                                 text.inputEl.addEventListener('blur', () => {
                                     const trigger = text.getValue().trim();
                                     if (!trigger) {
