@@ -114,7 +114,7 @@ export const DEFAULT_SETTINGS: ATOZSettings = {
     snippetLimit: 5,
     snippets: [],
     recentSnippets: {},
-    symbolTrigger: '/',
+    symbolTrigger: '~',
     symbolLimit: 5,
     symbols: [
         { id: '"', symbol: '"', closing: '"' },

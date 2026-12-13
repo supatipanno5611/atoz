@@ -81,7 +81,7 @@ After enabling the plugin, open **Settings → a to z** and configure only the f
 | Snippet trigger character | `@` | Opens snippet suggestions while typing. |
 | Snippet suggestion limit | `5` | Maximum number of snippet suggestions shown. |
 | Snippet list | Empty | Stores reusable text, one snippet per line. |
-| Symbol trigger character | `/` | Opens symbol suggestions while typing. |
+| Symbol trigger character | `~` | Opens symbol suggestions while typing. |
 | Symbol suggestion limit | `5` | Maximum number of symbol suggestions shown. |
 | Symbol list | Default symbol set | Configures each symbol's ID, displayed character, and optional closing character. |
 | Work note path | `work.md` | File opened by the **Open work note** command. |
@@ -132,7 +132,7 @@ Unsupported empty properties are removed automatically. Files containing unsuppo
 
 By default, type `@` followed by a search term to open snippet suggestions. Selecting an existing snippet replaces the typed range. A new snippet can be added directly from the suggestion list.
 
-Type `/` followed by a symbol ID to open symbol suggestions. A symbol with a closing character wraps selected text, or inserts the pair and places the cursor between them. Pressing Backspace between a matching pair deletes both characters.
+Type `~` followed by a symbol ID to open symbol suggestions. A symbol with a closing character wraps selected text, or inserts the pair and places the cursor between them. Pressing Backspace between a matching pair deletes both characters.
 
 ## Commands
 
