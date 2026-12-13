@@ -98,7 +98,7 @@ export const en = {
     'settings.support.heading': 'Support',
     'settings.support.name': 'Support development',
     'settings.support.desc': 'If this plugin helps you, you can support its development with a coffee.',
-    'settings.support.button': 'Support on Ko-fi',
+    'settings.support.button': 'Support',
     'settings.support.expand': 'Expand',
     'settings.support.collapse': 'Collapse',
 
