@@ -117,8 +117,8 @@ export const DEFAULT_SETTINGS: ATOZSettings = {
     symbolTrigger: '~',
     symbolLimit: 5,
     symbols: [
-        { id: '"', symbol: '"', closing: '"' },
-        { id: "'", symbol: "'", closing: "'" },
+        { id: '"', symbol: '“', closing: '”' },
+        { id: "'", symbol: '‘', closing: '’' },
         { id: '...', symbol: '…' },
         { id: '-', symbol: '—' },
         { id: ',', symbol: '‚' },
