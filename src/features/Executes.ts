@@ -22,7 +22,7 @@ export class ExecutesFeature {
             if (leaf.view instanceof MarkdownView && leaf.view.file) rootLeaves.push(leaf);
         });
     
-        const target = pickMostRecentLeaf(rootLeaves, this.plugin.app);
+        const target = pickMostRecentLeaf(rootLeaves);
         if (target) {
             workspace.setActiveLeaf(target, { focus: true });
             (target.view as MarkdownView).editor.focus();

@@ -1,24 +1,16 @@
-import { App, WorkspaceLeaf } from 'obsidian';
+import { WorkspaceLeaf } from 'obsidian';
 
 export function isRecord(value: unknown): value is Record<string, unknown> {
     return typeof value === 'object' && value !== null && !Array.isArray(value);
 }
 
-export function pickMostRecentLeaf(
-    leaves: WorkspaceLeaf[],
-    app: Pick<App, 'workspace'>,
-): WorkspaceLeaf | null {
-    if (leaves.length === 0) return null;
+// 탭을 마지막으로 활성화한 시각. 공개 API가 아니어서 없으면 0으로 본다.
+function getActiveTime(leaf: WorkspaceLeaf): number {
+    return (leaf as WorkspaceLeaf & { activeTime?: number }).activeTime ?? 0;
+}
 
-    const workspaceWithRecentLeaves = app.workspace as App['workspace'] & {
-        getRecentLeaves?: () => WorkspaceLeaf[];
-    };
-    const recentLeaves = workspaceWithRecentLeaves.getRecentLeaves?.() ?? [];
-    for (const recent of recentLeaves) {
-        if (leaves.includes(recent)) return recent;
-    }
-
-    return leaves[0] ?? null;
+export function pickMostRecentLeaf(leaves: WorkspaceLeaf[]): WorkspaceLeaf | null {
+    return [...leaves].sort((a, b) => getActiveTime(b) - getActiveTime(a))[0] ?? null;
 }
 
 export function escapeRegex(s: string): string {
